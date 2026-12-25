@@ -6,6 +6,7 @@
   "scripts": {
     "start": "npx @11ty/eleventy --serve",
     "serve": "npx @11ty/eleventy --serve",
+    "build": "npx @11ty/eleventy",
     "test:unit": "node --test",
     "test": "snyk test"
   },
