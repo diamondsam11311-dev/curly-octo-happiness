@@ -1,0 +1,19 @@
+primary:
+  - name: Services
+    contents:
+      - Product studio
+      - Site analytics
+      - Consultations
+  - name: Community
+    contents:
+      - text: GitHub Discussions
+        href: https://github.com/uswds/uswds/discussions
+      - text: Contributing
+        href: https://designsystem.digital.gov/about/contribute/
+      - text: Community guidelines
+        href: https://designsystem.digital.gov/about/community/#community-conduct
+  - name: Contact
+
+secondary:
+  - name: Design principles
+  - name: Log in
